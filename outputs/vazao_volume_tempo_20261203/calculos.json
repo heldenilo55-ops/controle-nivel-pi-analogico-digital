@@ -1,0 +1,516 @@
+{
+  "method": "Q=ΔV/Δt; ΔV=A*(25−20); tempos de passagem interpolados entre leituras consecutivas do CSV.",
+  "A_cm2": 69.39778171779854,
+  "volume_cm3": 346.9889085889927,
+  "initial_cm": 20,
+  "final_cm": 25,
+  "repetitions": 27,
+  "summary": [
+    {
+      "pwm_pct": 22.48,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 8.537426269020246,
+      "desvio_padrao_cm3_s": 0.1095823175696095
+    },
+    {
+      "pwm_pct": 30.11,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 19.93062679948132,
+      "desvio_padrao_cm3_s": 0.1493983509792863
+    },
+    {
+      "pwm_pct": 40.27,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 30.500968140994193,
+      "desvio_padrao_cm3_s": 0.11169549279616116
+    },
+    {
+      "pwm_pct": 50.05,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 39.23840995287656,
+      "desvio_padrao_cm3_s": 0.35521849477112954
+    },
+    {
+      "pwm_pct": 60.22,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 47.1706912654015,
+      "desvio_padrao_cm3_s": 0.024146277605194166
+    },
+    {
+      "pwm_pct": 70.38,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 54.33819338399792,
+      "desvio_padrao_cm3_s": 0.35922529784767887
+    },
+    {
+      "pwm_pct": 79.96,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 59.943069769852734,
+      "desvio_padrao_cm3_s": 1.1487872650986595
+    },
+    {
+      "pwm_pct": 90.32,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 66.02219152749943,
+      "desvio_padrao_cm3_s": 0.051357722559184645
+    },
+    {
+      "pwm_pct": 100.0,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 70.70850841846595,
+      "desvio_padrao_cm3_s": 0.5582004005854034
+    }
+  ],
+  "sources": {
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\analise_vazao\\resultados_por_repeticao.csv": "dd68d333ffb6acecdd72db9ff1ac26dca43b55f6fd24c538f04abc1abfbb9d48",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\100_ensaio_20261101_213422_743022.csv": "57030b3c8cb98808fedb09e0feb9058e252cd228ed22f3e20b5768dfc20f9803",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\20_ensaio_20261101_204145_623546.csv": "04d0369aa7098c85e7c2fd69bf6164d1822bab1663e31c9be723230f54c17c08",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\20_ensaio_20261101_210403_219653.csv": "4bc63453d2815a2a4dcdeeac0866a087a2382f61546da30a58ee9bac55170406",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\30_ensaio_20261101_211014_437554.csv": "ed10c0fd4d90a3a999e50bd17b29f2b6ee285d97ce4e60f115378b51c762f3bf",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\40_ensaio_20261101_211757_758423.csv": "fc8831cb7c520772a5b1dd813ca4d8430901db4dfa59aa49caafdb1f2289ae5b",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\50_ensaio_20261101_211957_140655.csv": "081e2dcfd34b2412ccb2c48dbb76032fb6704987511b2c5607127c5ae1a0fe00",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\60_ensaio_20261101_212220_917205.csv": "ba4171694a179d6ccae5d674d04c537ee82234a2abf9ead67c27c7413ae7cb5b",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\70_ensaio_20261101_212435_323154.csv": "acd32fa444d30dcc9495612b5777e388118db87edcabe7a2b66e952c6ec7d9b4",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\80_ensaio_20261101_212736_921270.csv": "4f8e37d3e424ef8d59373b7d12b0a07ef1a039a981fa4f176bb9c472876c97ef",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\90_ensaio_20261101_213039_941707.csv": "e9f4ab7dc06a2678b1ab77a4349faf4e82dbaa61188e8918805ff7e280131e44"
+  },
+  "crossing_brackets": [
+    {
+      "arquivo": "100_ensaio_20261101_213422_743022.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 4016.136,
+        "nivel_antes_cm": 19.957,
+        "tempo_depois_s": 4016.236,
+        "nivel_depois_cm": 20.056
+      },
+      "passagem25": {
+        "tempo_antes_s": 4021.036,
+        "nivel_antes_cm": 24.988,
+        "tempo_depois_s": 4021.136,
+        "nivel_depois_cm": 25.099
+      }
+    },
+    {
+      "arquivo": "100_ensaio_20261101_213422_743022.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 4045.336,
+        "nivel_antes_cm": 19.966,
+        "tempo_depois_s": 4045.436,
+        "nivel_depois_cm": 20.061
+      },
+      "passagem25": {
+        "tempo_antes_s": 4050.236,
+        "nivel_antes_cm": 24.949,
+        "tempo_depois_s": 4050.336,
+        "nivel_depois_cm": 25.059
+      }
+    },
+    {
+      "arquivo": "100_ensaio_20261101_213422_743022.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 4074.436,
+        "nivel_antes_cm": 19.952,
+        "tempo_depois_s": 4074.536,
+        "nivel_depois_cm": 20.042
+      },
+      "passagem25": {
+        "tempo_antes_s": 4079.336,
+        "nivel_antes_cm": 24.905,
+        "tempo_depois_s": 4079.436,
+        "nivel_depois_cm": 25.002
+      }
+    },
+    {
+      "arquivo": "20_ensaio_20261101_204145_623546.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 1921.236,
+        "nivel_antes_cm": 19.999,
+        "tempo_depois_s": 1921.336,
+        "nivel_depois_cm": 20.015
+      },
+      "passagem25": {
+        "tempo_antes_s": 1961.336,
+        "nivel_antes_cm": 24.994,
+        "tempo_depois_s": 1961.436,
+        "nivel_depois_cm": 25.008
+      }
+    },
+    {
+      "arquivo": "20_ensaio_20261101_210403_219653.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 2200.836,
+        "nivel_antes_cm": 19.99,
+        "tempo_depois_s": 2200.936,
+        "nivel_depois_cm": 20.008
+      },
+      "passagem25": {
+        "tempo_antes_s": 2242.036,
+        "nivel_antes_cm": 24.995,
+        "tempo_depois_s": 2242.136,
+        "nivel_depois_cm": 25.009
+      }
+    },
+    {
+      "arquivo": "20_ensaio_20261101_210403_219653.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 2290.736,
+        "nivel_antes_cm": 19.988,
+        "tempo_depois_s": 2290.836,
+        "nivel_depois_cm": 20.001
+      },
+      "passagem25": {
+        "tempo_antes_s": 2331.436,
+        "nivel_antes_cm": 24.997,
+        "tempo_depois_s": 2331.536,
+        "nivel_depois_cm": 25.013
+      }
+    },
+    {
+      "arquivo": "30_ensaio_20261101_211014_437554.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 2573.236,
+        "nivel_antes_cm": 19.99,
+        "tempo_depois_s": 2573.336,
+        "nivel_depois_cm": 20.028
+      },
+      "passagem25": {
+        "tempo_antes_s": 2590.436,
+        "nivel_antes_cm": 24.975,
+        "tempo_depois_s": 2590.536,
+        "nivel_depois_cm": 25.003
+      }
+    },
+    {
+      "arquivo": "30_ensaio_20261101_211014_437554.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 2639.736,
+        "nivel_antes_cm": 19.99,
+        "tempo_depois_s": 2639.836,
+        "nivel_depois_cm": 20.025
+      },
+      "passagem25": {
+        "tempo_antes_s": 2657.136,
+        "nivel_antes_cm": 24.969,
+        "tempo_depois_s": 2657.236,
+        "nivel_depois_cm": 25.004
+      }
+    },
+    {
+      "arquivo": "30_ensaio_20261101_211014_437554.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 2687.836,
+        "nivel_antes_cm": 19.973,
+        "tempo_depois_s": 2687.936,
+        "nivel_depois_cm": 20.005
+      },
+      "passagem25": {
+        "tempo_antes_s": 2705.336,
+        "nivel_antes_cm": 24.974,
+        "tempo_depois_s": 2705.436,
+        "nivel_depois_cm": 25.002
+      }
+    },
+    {
+      "arquivo": "40_ensaio_20261101_211757_758423.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3042.436,
+        "nivel_antes_cm": 19.988,
+        "tempo_depois_s": 3042.536,
+        "nivel_depois_cm": 20.039
+      },
+      "passagem25": {
+        "tempo_antes_s": 3053.736,
+        "nivel_antes_cm": 24.96,
+        "tempo_depois_s": 3053.836,
+        "nivel_depois_cm": 25.015
+      }
+    },
+    {
+      "arquivo": "40_ensaio_20261101_211757_758423.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3073.636,
+        "nivel_antes_cm": 19.97,
+        "tempo_depois_s": 3073.736,
+        "nivel_depois_cm": 20.023
+      },
+      "passagem25": {
+        "tempo_antes_s": 3085.036,
+        "nivel_antes_cm": 24.995,
+        "tempo_depois_s": 3085.136,
+        "nivel_depois_cm": 25.036
+      }
+    },
+    {
+      "arquivo": "40_ensaio_20261101_211757_758423.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3104.036,
+        "nivel_antes_cm": 19.98,
+        "tempo_depois_s": 3104.136,
+        "nivel_depois_cm": 20.029
+      },
+      "passagem25": {
+        "tempo_antes_s": 3115.436,
+        "nivel_antes_cm": 24.968,
+        "tempo_depois_s": 3115.536,
+        "nivel_depois_cm": 25.017
+      }
+    },
+    {
+      "arquivo": "50_ensaio_20261101_211957_140655.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3170.136,
+        "nivel_antes_cm": 19.958,
+        "tempo_depois_s": 3170.236,
+        "nivel_depois_cm": 20.023
+      },
+      "passagem25": {
+        "tempo_antes_s": 3178.936,
+        "nivel_antes_cm": 24.949,
+        "tempo_depois_s": 3179.036,
+        "nivel_depois_cm": 25.007
+      }
+    },
+    {
+      "arquivo": "50_ensaio_20261101_211957_140655.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3198.936,
+        "nivel_antes_cm": 19.978,
+        "tempo_depois_s": 3199.036,
+        "nivel_depois_cm": 20.038
+      },
+      "passagem25": {
+        "tempo_antes_s": 3207.836,
+        "nivel_antes_cm": 24.956,
+        "tempo_depois_s": 3207.936,
+        "nivel_depois_cm": 25.02
+      }
+    },
+    {
+      "arquivo": "50_ensaio_20261101_211957_140655.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3234.036,
+        "nivel_antes_cm": 19.952,
+        "tempo_depois_s": 3234.136,
+        "nivel_depois_cm": 20.017
+      },
+      "passagem25": {
+        "tempo_antes_s": 3242.836,
+        "nivel_antes_cm": 24.97,
+        "tempo_depois_s": 3242.936,
+        "nivel_depois_cm": 25.031
+      }
+    },
+    {
+      "arquivo": "60_ensaio_20261101_212220_917205.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3306.736,
+        "nivel_antes_cm": 19.938,
+        "tempo_depois_s": 3306.836,
+        "nivel_depois_cm": 20.005
+      },
+      "passagem25": {
+        "tempo_antes_s": 3314.136,
+        "nivel_antes_cm": 24.962,
+        "tempo_depois_s": 3314.236,
+        "nivel_depois_cm": 25.035
+      }
+    },
+    {
+      "arquivo": "60_ensaio_20261101_212220_917205.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3337.036,
+        "nivel_antes_cm": 19.98,
+        "tempo_depois_s": 3337.136,
+        "nivel_depois_cm": 20.043
+      },
+      "passagem25": {
+        "tempo_antes_s": 3344.336,
+        "nivel_antes_cm": 24.938,
+        "tempo_depois_s": 3344.436,
+        "nivel_depois_cm": 25.012
+      }
+    },
+    {
+      "arquivo": "60_ensaio_20261101_212220_917205.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3367.736,
+        "nivel_antes_cm": 19.965,
+        "tempo_depois_s": 3367.836,
+        "nivel_depois_cm": 20.025
+      },
+      "passagem25": {
+        "tempo_antes_s": 3375.136,
+        "nivel_antes_cm": 24.989,
+        "tempo_depois_s": 3375.236,
+        "nivel_depois_cm": 25.063
+      }
+    },
+    {
+      "arquivo": "70_ensaio_20261101_212435_323154.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3434.836,
+        "nivel_antes_cm": 19.99,
+        "tempo_depois_s": 3434.936,
+        "nivel_depois_cm": 20.073
+      },
+      "passagem25": {
+        "tempo_antes_s": 3441.136,
+        "nivel_antes_cm": 24.956,
+        "tempo_depois_s": 3441.236,
+        "nivel_depois_cm": 25.034
+      }
+    },
+    {
+      "arquivo": "70_ensaio_20261101_212435_323154.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3464.136,
+        "nivel_antes_cm": 19.988,
+        "tempo_depois_s": 3464.236,
+        "nivel_depois_cm": 20.064
+      },
+      "passagem25": {
+        "tempo_antes_s": 3470.536,
+        "nivel_antes_cm": 24.963,
+        "tempo_depois_s": 3470.636,
+        "nivel_depois_cm": 25.046
+      }
+    },
+    {
+      "arquivo": "70_ensaio_20261101_212435_323154.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3523.836,
+        "nivel_antes_cm": 19.941,
+        "tempo_depois_s": 3523.936,
+        "nivel_depois_cm": 20.017
+      },
+      "passagem25": {
+        "tempo_antes_s": 3530.236,
+        "nivel_antes_cm": 24.944,
+        "tempo_depois_s": 3530.336,
+        "nivel_depois_cm": 25.034
+      }
+    },
+    {
+      "arquivo": "80_ensaio_20261101_212736_921270.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3614.236,
+        "nivel_antes_cm": 19.942,
+        "tempo_depois_s": 3614.336,
+        "nivel_depois_cm": 20.023
+      },
+      "passagem25": {
+        "tempo_antes_s": 3619.936,
+        "nivel_antes_cm": 24.96,
+        "tempo_depois_s": 3620.036,
+        "nivel_depois_cm": 25.065
+      }
+    },
+    {
+      "arquivo": "80_ensaio_20261101_212736_921270.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3664.236,
+        "nivel_antes_cm": 19.966,
+        "tempo_depois_s": 3664.336,
+        "nivel_depois_cm": 20.054
+      },
+      "passagem25": {
+        "tempo_antes_s": 3670.036,
+        "nivel_antes_cm": 24.941,
+        "tempo_depois_s": 3670.136,
+        "nivel_depois_cm": 25.032
+      }
+    },
+    {
+      "arquivo": "80_ensaio_20261101_212736_921270.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3691.936,
+        "nivel_antes_cm": 19.974,
+        "tempo_depois_s": 3692.036,
+        "nivel_depois_cm": 20.042
+      },
+      "passagem25": {
+        "tempo_antes_s": 3697.836,
+        "nivel_antes_cm": 24.984,
+        "tempo_depois_s": 3697.936,
+        "nivel_depois_cm": 25.086
+      }
+    },
+    {
+      "arquivo": "90_ensaio_20261101_213039_941707.csv",
+      "repeticao": 1,
+      "passagem20": {
+        "tempo_antes_s": 3796.836,
+        "nivel_antes_cm": 19.912,
+        "tempo_depois_s": 3796.936,
+        "nivel_depois_cm": 20.004
+      },
+      "passagem25": {
+        "tempo_antes_s": 3802.136,
+        "nivel_antes_cm": 24.955,
+        "tempo_depois_s": 3802.236,
+        "nivel_depois_cm": 25.044
+      }
+    },
+    {
+      "arquivo": "90_ensaio_20261101_213039_941707.csv",
+      "repeticao": 2,
+      "passagem20": {
+        "tempo_antes_s": 3837.036,
+        "nivel_antes_cm": 19.922,
+        "tempo_depois_s": 3837.136,
+        "nivel_depois_cm": 20.012
+      },
+      "passagem25": {
+        "tempo_antes_s": 3842.336,
+        "nivel_antes_cm": 24.966,
+        "tempo_depois_s": 3842.436,
+        "nivel_depois_cm": 25.054
+      }
+    },
+    {
+      "arquivo": "90_ensaio_20261101_213039_941707.csv",
+      "repeticao": 3,
+      "passagem20": {
+        "tempo_antes_s": 3878.336,
+        "nivel_antes_cm": 19.965,
+        "tempo_depois_s": 3878.436,
+        "nivel_depois_cm": 20.064
+      },
+      "passagem25": {
+        "tempo_antes_s": 3883.536,
+        "nivel_antes_cm": 24.917,
+        "tempo_depois_s": 3883.636,
+        "nivel_depois_cm": 25.004
+      }
+    }
+  ],
+  "assumptions": [
+    "Saída fechada nas subidas; área constante; níveis e tempos registrados preservados.",
+    "Interpolação somente para localizar passagem por20/25cm entre leituras; não se ajusta uma reta à curva inteira.",
+    "Mesmo conjunto de27acionamentos da caracterização anterior; não foram incluídos ensaios posteriores."
+  ]
+}

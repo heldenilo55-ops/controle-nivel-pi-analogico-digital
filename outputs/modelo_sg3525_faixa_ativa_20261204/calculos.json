@@ -1,0 +1,171 @@
+{
+  "sources": {
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\analise_vazao\\resultados_por_repeticao.csv": "dd68d333ffb6acecdd72db9ff1ac26dca43b55f6fd24c538f04abc1abfbb9d48",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\100_ensaio_20261101_213422_743022.csv": "57030b3c8cb98808fedb09e0feb9058e252cd228ed22f3e20b5768dfc20f9803",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\20_ensaio_20261101_204145_623546.csv": "04d0369aa7098c85e7c2fd69bf6164d1822bab1663e31c9be723230f54c17c08",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\20_ensaio_20261101_210403_219653.csv": "4bc63453d2815a2a4dcdeeac0866a087a2382f61546da30a58ee9bac55170406",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\30_ensaio_20261101_211014_437554.csv": "ed10c0fd4d90a3a999e50bd17b29f2b6ee285d97ce4e60f115378b51c762f3bf",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\40_ensaio_20261101_211757_758423.csv": "fc8831cb7c520772a5b1dd813ca4d8430901db4dfa59aa49caafdb1f2289ae5b",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\50_ensaio_20261101_211957_140655.csv": "081e2dcfd34b2412ccb2c48dbb76032fb6704987511b2c5607127c5ae1a0fe00",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\60_ensaio_20261101_212220_917205.csv": "ba4171694a179d6ccae5d674d04c537ee82234a2abf9ead67c27c7413ae7cb5b",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\70_ensaio_20261101_212435_323154.csv": "acd32fa444d30dcc9495612b5777e388118db87edcabe7a2b66e952c6ec7d9b4",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\80_ensaio_20261101_212736_921270.csv": "4f8e37d3e424ef8d59373b7d12b0a07ef1a039a981fa4f176bb9c472876c97ef",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\90_ensaio_20261101_213039_941707.csv": "e9f4ab7dc06a2678b1ab77a4349faf4e82dbaa61188e8918805ff7e280131e44",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\ensaio_20261125_233125_638024.csv": "ea914c056c6a0963fdcff25cdb760b5051cd9aac5074606a7a9d8bda6cb7a1c1",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\outputs\\vazao_volume_tempo_20261203\\resumo_por_pwm.csv": "177bd54351d64fcb78251530ffc911b7862480a6761d1fdba8241954bba0f253",
+    "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\outputs\\vazao_volume_tempo_20261203\\calculos.json": "faa23cd2adbcf257f86940d7bdab5fefe053a78c545770e01d121efa304da3dc"
+  },
+  "pump_method": "Q=ΔV/Δt; ΔV=A*(25−20); tempos de passagem interpolados entre leituras consecutivas do CSV.",
+  "pump_volume_cm3": 346.9889085889927,
+  "pump_summary": [
+    {
+      "pwm_pct": 22.48,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 8.537426269020246,
+      "desvio_padrao_cm3_s": 0.1095823175696095
+    },
+    {
+      "pwm_pct": 30.11,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 19.93062679948132,
+      "desvio_padrao_cm3_s": 0.1493983509792863
+    },
+    {
+      "pwm_pct": 40.27,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 30.500968140994193,
+      "desvio_padrao_cm3_s": 0.11169549279616116
+    },
+    {
+      "pwm_pct": 50.05,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 39.23840995287656,
+      "desvio_padrao_cm3_s": 0.35521849477112954
+    },
+    {
+      "pwm_pct": 60.22,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 47.1706912654015,
+      "desvio_padrao_cm3_s": 0.024146277605194166
+    },
+    {
+      "pwm_pct": 70.38,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 54.33819338399792,
+      "desvio_padrao_cm3_s": 0.35922529784767887
+    },
+    {
+      "pwm_pct": 79.96,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 59.943069769852734,
+      "desvio_padrao_cm3_s": 1.1487872650986595
+    },
+    {
+      "pwm_pct": 90.32,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 66.02219152749943,
+      "desvio_padrao_cm3_s": 0.051357722559184645
+    },
+    {
+      "pwm_pct": 100.0,
+      "repeticoes": 3,
+      "vazao_media_cm3_s": 70.70850841846595,
+      "desvio_padrao_cm3_s": 0.5582004005854034
+    }
+  ],
+  "quadratic_fit": {
+    "coefficients": [
+      -0.0054658585406656265,
+      1.4441176514564453,
+      -19.727039164738
+    ],
+    "range_pct": [
+      22.48,
+      100.0
+    ],
+    "r2": 0.9983719066156533,
+    "rmse_cm3_s": 0.8082519318890408,
+    "max_abs_error_cm3_s": 1.4371255711138549
+  },
+  "plateau": {
+    "start_s": 1203.493,
+    "end_s": 1263.493,
+    "samples": 601,
+    "h0_cm": 23.158194675540766,
+    "pwm_pct": 37.34,
+    "std_cm": 0.03241485000379103,
+    "trend_cm_min": 0.09427563142269088
+  },
+  "model": {
+    "A_cm2": 69.39778171779854,
+    "hd_cm": 26.0,
+    "Q0_cm3_s": 26.575400744343984,
+    "Ceq_cm_2_5_s": 3.7903722132526556,
+    "h0_cm": 23.158194675540766,
+    "u0_pct": 37.34,
+    "R_s_cm2": 3.6995261255658067,
+    "tau_s": 256.7389065213088,
+    "Km_cm_pp": 3.8324402423862423,
+    "kq_cm3_s_pp": 1.0359273356395362,
+    "pump_offset_cm3_s": -12.106125968436299,
+    "Sa_V_cm": 0.041940734441122875,
+    "Sd_V_cm": 0.028924644442153705,
+    "Ma_pp_V": 44.69972313113517,
+    "Md_pp_V": 30.303030303030305,
+    "electrical_gain_analog": 7.184826020876274,
+    "electrical_gain_digital": 3.3591506471764676,
+    "gamma": 2.138881751824818,
+    "Kpa": 4.791666666666667,
+    "Kia": 0.09018759018759018,
+    "Kpd_exact": 10.248808394160587,
+    "Kid_exact": 0.19290059089329165,
+    "Kpd_applied": 10.4,
+    "Kid_applied": 0.195,
+    "Ta_s": 1
+  },
+  "open_loop": {
+    "start_uptime_s": 190.993,
+    "end_uptime_s": 1263.493,
+    "samples": 10726,
+    "duration_s": 1072.5,
+    "initial_cm": 0.514,
+    "measured_final_cm": 23.221,
+    "predicted_final_cm": 22.85061960106538,
+    "rmse_cm": 0.7002311373528861,
+    "mae_cm": 0.5558537929726534,
+    "max_abs_error_cm": 1.834284693741929,
+    "integration_halved_step_difference_cm": 1.8829382497642655e-13,
+    "independent_validation": false,
+    "coefficient_estimated_from": "Últimos 60 s do mesmo registro de malha aberta."
+  },
+  "ideal_simulations": {
+    "analog": {
+      "rise10_90_s": 12.98,
+      "overshoot_pct": 6.827098851383817,
+      "settling2pct_s": 103.3
+    },
+    "digital": {
+      "rise10_90_s": 11.94,
+      "overshoot_pct": 6.96505853746614,
+      "settling2pct_s": 101.31
+    }
+  },
+  "checks": {
+    "continuous_analytic_vs_RK4_max_difference": 6.772360450213455e-15,
+    "stable_analog_poles": [
+      -0.11628521717796911,
+      -0.021704352965704287
+    ],
+    "stable_digital_poles": [
+      0.9787258356483507,
+      0.8803054491096669
+    ]
+  },
+  "assumptions": [
+    "Ceq obtido por Qin≈Qout no patamar com pequena subida residual.",
+    "Vazão estimada pelo ajuste quadrático das nove médias históricas, não medida simultaneamente.",
+    "Quadrática caracterizada somente de22.48a100%PWM; não valida partida ou comandos intermediários abaixo dessa faixa.",
+    "Comparação em malha aberta usa registro empregado na identificação; não é validação independente.",
+    "Previsões ideais locais mantêm ganhos aplicados nos ensaios e desprezam filtro, saturação, quantização e tolerâncias."
+  ]
+}

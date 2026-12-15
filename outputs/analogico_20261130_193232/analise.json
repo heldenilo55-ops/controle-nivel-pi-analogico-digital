@@ -1,0 +1,163 @@
+{
+  "source": "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\ensaios\\ensaio_20261130_193232_590476.csv",
+  "sha256": "a9c4278a7b87ec06a1a4373ffdce4dc8c71a7e9b2793ef6cbba534fb2fd3f0d8",
+  "samples": 13344,
+  "start_uptime_s": 101.803,
+  "end_uptime_s": 1436.103,
+  "duration_s": 1334.3000000000002,
+  "sample_interval_s": 0.1,
+  "mode": "LEI",
+  "plateaus": {
+    "before_start": {
+      "start_relative_s": 0,
+      "end_relative_s": 7,
+      "n": 70,
+      "mean_cm": 0.5794428571428571,
+      "std_population_cm": 0.004128769149986177,
+      "min_cm": 0.569,
+      "max_cm": 0.587,
+      "trend_cm_min": -0.0846435132534362
+    },
+    "initial_operating": {
+      "start_relative_s": 220,
+      "end_relative_s": 280,
+      "n": 600,
+      "mean_cm": 21.226536666666664,
+      "std_population_cm": 0.013115715340342227,
+      "min_cm": 21.178,
+      "max_cm": 21.259,
+      "trend_cm_min": -0.028352345423176536
+    },
+    "after_up_step": {
+      "start_relative_s": 390,
+      "end_relative_s": 450,
+      "n": 600,
+      "mean_cm": 23.218258333333335,
+      "std_population_cm": 0.0180875167971972,
+      "min_cm": 23.179,
+      "max_cm": 23.262,
+      "trend_cm_min": -0.044914674762989173
+    },
+    "after_down_step": {
+      "start_relative_s": 620,
+      "end_relative_s": 680,
+      "n": 600,
+      "mean_cm": 21.09114166666667,
+      "std_population_cm": 0.010731647771376453,
+      "min_cm": 21.065,
+      "max_cm": 21.118,
+      "trend_cm_min": -0.014603757232659638
+    },
+    "second_valve_open": {
+      "start_relative_s": 880,
+      "end_relative_s": 940,
+      "n": 600,
+      "mean_cm": 21.03659833333333,
+      "std_population_cm": 0.009719756369831972,
+      "min_cm": 21.007,
+      "max_cm": 21.068,
+      "trend_cm_min": 0.021489809693916426
+    },
+    "second_valve_closed": {
+      "start_relative_s": 1120,
+      "end_relative_s": 1180,
+      "n": 600,
+      "mean_cm": 21.13483666666667,
+      "std_population_cm": 0.011766618980073267,
+      "min_cm": 21.106,
+      "max_cm": 21.165,
+      "trend_cm_min": -0.02001798893882217
+    },
+    "after_drainage": {
+      "start_relative_s": 1260,
+      "end_relative_s": 1334.3100000000002,
+      "n": 744,
+      "mean_cm": 0.5534798387096774,
+      "std_population_cm": 0.003136178411339011,
+      "min_cm": 0.545,
+      "max_cm": 0.565,
+      "trend_cm_min": -0.0025057511589006236
+    }
+  },
+  "extremes": {
+    "startup_max": {
+      "level_cm": 21.848,
+      "time_relative_s": 73.6,
+      "time_uptime_s": 175.403
+    },
+    "up_step_max": {
+      "level_cm": 23.363,
+      "time_relative_s": 334.4,
+      "time_uptime_s": 436.203
+    },
+    "down_step_min": {
+      "level_cm": 20.997,
+      "time_relative_s": 496.5,
+      "time_uptime_s": 598.303
+    },
+    "valve_open_min": {
+      "level_cm": 19.6,
+      "time_relative_s": 708.3,
+      "time_uptime_s": 810.103
+    },
+    "valve_close_max": {
+      "level_cm": 22.7,
+      "time_relative_s": 966.3000000000001,
+      "time_uptime_s": 1068.103
+    }
+  },
+  "metrics": {
+    "observed_up_change_cm": 1.9917216666666704,
+    "observed_down_change_cm": -2.127116666666666,
+    "up_overshoot_above_window_mean_cm": 0.14474166666666477,
+    "up_overshoot_relative_to_observed_step_pct": 7.2671633335647385,
+    "up_rise_10_90_s": 15.0,
+    "down_fall_10_90_s": 15.0,
+    "down_undershoot_below_window_mean_cm": 0.09414166666666901,
+    "opening_level_drop_cm": 1.4911416666666675,
+    "opening_recovered_window_difference_cm": -0.054543333333338495,
+    "closing_level_rise_cm": 1.6634016666666689,
+    "closing_recovered_window_difference_cm": 0.09823833333333809,
+    "startup_peak_above_initial_window_mean_cm": 0.6214633333333346
+  },
+  "estimated_events": [
+    {
+      "event": "Partida",
+      "relative_s": 10.0,
+      "uptime_s": 111.803
+    },
+    {
+      "event": "Referência +2 cm",
+      "relative_s": 285.0,
+      "uptime_s": 386.803
+    },
+    {
+      "event": "Referência −2 cm",
+      "relative_s": 455.0,
+      "uptime_s": 556.803
+    },
+    {
+      "event": "Abre 2ª torneira",
+      "relative_s": 687.0,
+      "uptime_s": 788.803
+    },
+    {
+      "event": "Fecha 2ª torneira",
+      "relative_s": 945.0,
+      "uptime_s": 1046.8029999999999
+    },
+    {
+      "event": "Desliga",
+      "relative_s": 1182.0,
+      "uptime_s": 1283.8029999999999
+    }
+  ],
+  "limitations": [
+    "Eventos e ordem informados pelo operador; instantes aproximados inferidos da curva, não registrados como comandos.",
+    "Referência nominal contextual21→23→21cm, sem referência/tensão externa medida no CSV.",
+    "Sem medição de PWM, tensão do PI, vazão adicional ou abertura de válvula. Ativo=1 em LEI não indica bomba ligada.",
+    "Patamares são médias de janelas declaradas; erros em relação à referência exata e tempos de acomodação desde os comandos não determinados.",
+    "Subida10–90% e descida10–90% calculadas com a mudança observada entre médias, não a referência não medida.",
+    "Uma sequência de ensaio não demonstra repetibilidade; aberturas hidráulicas entre ensaios anteriores não confirmadas."
+  ]
+}

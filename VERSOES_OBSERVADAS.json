@@ -1,0 +1,7 @@
+{
+  "espressif32": "6.12.0",
+  "MultiMap": "0.4.0",
+  "LiquidCrystal": "1.0.7",
+  "numpy": "2.4.6",
+  "matplotlib": "3.9.4"
+}

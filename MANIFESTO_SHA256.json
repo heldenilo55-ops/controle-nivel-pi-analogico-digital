@@ -1,0 +1,290 @@
+{
+  ".gitignore": {
+    "sha256": "24abf53ca56f532d22ee59dd8e63417cf0aa815c2339453dd4929e6732885919",
+    "bytes": 71
+  },
+  "LEIA-ME.txt": {
+    "sha256": "9cf84eb9d8411a531c89b0f9b4f1ffb97dde996c49d29410988a3fe3ac4f5a23",
+    "bytes": 2252
+  },
+  "README.md": {
+    "sha256": "e13b74aa1ea2457144a5cc213fbad6be238090abf2e5c88c6191cc513a0bddb0",
+    "bytes": 2323
+  },
+  "reproduzir.py": {
+    "sha256": "bf6ceeac13ce82a64f14559403f75be85ac48c7e6e8c8f09138deb463d379b9f",
+    "bytes": 771
+  },
+  "requirements-analise.txt": {
+    "sha256": "aab24fb841ad8ec6d6ee3877128033111aa65a2d4e5c1a088590c890d541c30b",
+    "bytes": 19
+  },
+  "VERSOES_OBSERVADAS.json": {
+    "sha256": "667d78d8eed5454cbc88731221f9464987bda15ad6d7486f1b8bf2bccff0f1ec",
+    "bytes": 131
+  },
+  "analise_vazao/resultados_por_repeticao.csv": {
+    "sha256": "dd68d333ffb6acecdd72db9ff1ac26dca43b55f6fd24c538f04abc1abfbb9d48",
+    "bytes": 4407
+  },
+  "aquisicao/monitor_vazao.py": {
+    "sha256": "59b00ab1817b89767dc45d71b282e0236818457bc933eee000e837a3eaa29983",
+    "bytes": 11556
+  },
+  "aquisicao/painel_monitor.py": {
+    "sha256": "040fe80c4a285e410f163dc19703fd7289b1f33cfa2adeef86bdd5c610efe012",
+    "bytes": 7744
+  },
+  "aquisicao/requirements.txt": {
+    "sha256": "940bff75de2332e7e3932c0537af81c1e4893b3fe8d6edfa5680eaf270933e99",
+    "bytes": 65
+  },
+  "cotacoes/levantamento_original.json": {
+    "sha256": "4e4b141961a02a53df5b0b03fca7e3feee83effdf325ac1448e02cd87caa30e8",
+    "bytes": 10336
+  },
+  "cotacoes/levantamento_revisado_20261206.json": {
+    "sha256": "70140802d5ae85c5ac159685ee964d720304917f3930ec561838d34f0d0ef669",
+    "bytes": 11323
+  },
+  "cotacoes/pendencias_de_conferencia.txt": {
+    "sha256": "0a23571d0809e8684e0fa953c0c1cae4e70e1293f8fe44172600c1e2eb38d97e",
+    "bytes": 499
+  },
+  "ensaios/100_ensaio_20261101_213422_743022.csv": {
+    "sha256": "57030b3c8cb98808fedb09e0feb9058e252cd228ed22f3e20b5768dfc20f9803",
+    "bytes": 26517
+  },
+  "ensaios/20_ensaio_20261101_204145_623546.csv": {
+    "sha256": "04d0369aa7098c85e7c2fd69bf6164d1822bab1663e31c9be723230f54c17c08",
+    "bytes": 322430
+  },
+  "ensaios/20_ensaio_20261101_210403_219653.csv": {
+    "sha256": "4bc63453d2815a2a4dcdeeac0866a087a2382f61546da30a58ee9bac55170406",
+    "bytes": 50324
+  },
+  "ensaios/30_ensaio_20261101_211014_437554.csv": {
+    "sha256": "ed10c0fd4d90a3a999e50bd17b29f2b6ee285d97ce4e60f115378b51c762f3bf",
+    "bytes": 45450
+  },
+  "ensaios/40_ensaio_20261101_211757_758423.csv": {
+    "sha256": "fc8831cb7c520772a5b1dd813ca4d8430901db4dfa59aa49caafdb1f2289ae5b",
+    "bytes": 29783
+  },
+  "ensaios/50_ensaio_20261101_211957_140655.csv": {
+    "sha256": "081e2dcfd34b2412ccb2c48dbb76032fb6704987511b2c5607127c5ae1a0fe00",
+    "bytes": 31569
+  },
+  "ensaios/60_ensaio_20261101_212220_917205.csv": {
+    "sha256": "ba4171694a179d6ccae5d674d04c537ee82234a2abf9ead67c27c7413ae7cb5b",
+    "bytes": 28205
+  },
+  "ensaios/70_ensaio_20261101_212435_323154.csv": {
+    "sha256": "acd32fa444d30dcc9495612b5777e388118db87edcabe7a2b66e952c6ec7d9b4",
+    "bytes": 36489
+  },
+  "ensaios/80_ensaio_20261101_212736_921270.csv": {
+    "sha256": "4f8e37d3e424ef8d59373b7d12b0a07ef1a039a981fa4f176bb9c472876c97ef",
+    "bytes": 36122
+  },
+  "ensaios/90_ensaio_20261101_213039_941707.csv": {
+    "sha256": "e9f4ab7dc06a2678b1ab77a4349faf4e82dbaa61188e8918805ff7e280131e44",
+    "bytes": 38435
+  },
+  "ensaios/ensaio_20261125_233125_638024.csv": {
+    "sha256": "ea914c056c6a0963fdcff25cdb760b5051cd9aac5074606a7a9d8bda6cb7a1c1",
+    "bytes": 929251
+  },
+  "ensaios/ensaio_20261130_193232_590476.csv": {
+    "sha256": "a9c4278a7b87ec06a1a4373ffdce4dc8c71a7e9b2793ef6cbba534fb2fd3f0d8",
+    "bytes": 1015264
+  },
+  "ensaios/ensaio_20261130_200559_336370.csv": {
+    "sha256": "60ef305dd77055dabc4e315d14b1b8457005902f39a32460f91ff1a369056d7b",
+    "bytes": 2299455
+  },
+  "ferramentas/analisar_vazao_volume_tempo.py": {
+    "sha256": "af1e1b67709f36468ba0ac5aa09bf1d8423636261b44a572a534f56b0a457f22",
+    "bytes": 5341
+  },
+  "firmware/platformio.ini": {
+    "sha256": "e6bc8fb36cdb3febac1fe084785c393482f71b6d45c557bd42ddd949b1c34b55",
+    "bytes": 555
+  },
+  "firmware/include/EstabilidadeNivel.h": {
+    "sha256": "2df8828f1bd45cbfab0bc1a1b67f447fa930c15ee577f9523091d29bbbb02d54",
+    "bytes": 3473
+  },
+  "firmware/src/main.cpp": {
+    "sha256": "f40dd5650f5df02bd74e3577c41cdc9ce6986a0d0580202282f3497f65c37eb5",
+    "bytes": 26241
+  },
+  "outputs/analisar_analogico_20261130.py": {
+    "sha256": "af99b91c2b1628a3f191fbf5a76ee4a2209523aa695ce7b6fe29d3408af08a93",
+    "bytes": 7245
+  },
+  "outputs/calcular_banda_amostragem_20261205.py": {
+    "sha256": "c83bf3d37deb8986397101e700957af6a2133d2442ff7c938706ee78289e1d6d",
+    "bytes": 1120
+  },
+  "outputs/justificativa_Ta_20261205.json": {
+    "sha256": "322c9d0c6b6d609ae08e6682ee070f551784a7ce1372f191577601d208ba5f38",
+    "bytes": 435
+  },
+  "outputs/projeto_pi_por_polos_20261205.py": {
+    "sha256": "d9fd7e1822a8334db489012b7ccd477ae859eaca715a6dcfc1943885b76b20ed",
+    "bytes": 3562
+  },
+  "outputs/recalcular_sg3525_faixa_ativa_20261204.py": {
+    "sha256": "bc8f59f24feca226592b0019ad43bee6360b1fe57e610e3d3b58c3e5a350891b",
+    "bytes": 10150
+  },
+  "outputs/reproduzir_calibracao.py": {
+    "sha256": "3b49ff298624c7c6b0f2645dcd7fe1e3bdee495303a4d585e6bf629e8c6d446d",
+    "bytes": 1989
+  },
+  "outputs/reproduzir_comparacao_experimental.py": {
+    "sha256": "7ea73a67cc65ff2ed4a226978364ece4978337413956793c5df811e331f31a5d",
+    "bytes": 4669
+  },
+  "outputs/selecionar_digital_20261130.py": {
+    "sha256": "3c118c90d6c8c7c1a109a9d189d9136eadd24b46898ade72b482e6c83bbae5c0",
+    "bytes": 8190
+  },
+  "outputs/analogico_20261130_193232/analise.json": {
+    "sha256": "b9d24f8ec3b578213fe1cbe715fc3f7c77ea8019d4d9902c89603f5e3b28ebb2",
+    "bytes": 5359
+  },
+  "outputs/analogico_20261130_193232/degraus_e_perturbacoes.png": {
+    "sha256": "241dea775e186bb94c4f1b8d1f13df2e4653e4d6da9897137a230ec18de1c342",
+    "bytes": 345389
+  },
+  "outputs/analogico_20261130_193232/degraus_e_perturbacoes.svg": {
+    "sha256": "88ae9f19421633195e4ecc1c80a1d8d06cc3a61fd37fd6e05684dc5462170940",
+    "bytes": 252825
+  },
+  "outputs/analogico_20261130_193232/registro_completo.png": {
+    "sha256": "68895c473d69970f9bfc7df8915338956ec321b5c49b1ea36db43a05b4df7904",
+    "bytes": 203044
+  },
+  "outputs/analogico_20261130_193232/registro_completo.svg": {
+    "sha256": "b235acfbe6b9e1eb4146317723bca065fd9aafefe1ed63b1a287f147a63ecba6",
+    "bytes": 123405
+  },
+  "outputs/calibracao_duas_curvas_20261203/calibracao_sensor_duas_curvas_20261203.png": {
+    "sha256": "4f0eb98a8ba4423d204c867b4d4e1adb203fbd92b3b284f965ad8a5c376ef4fb",
+    "bytes": 174794
+  },
+  "outputs/calibracao_duas_curvas_20261203/calibracao_sensor_duas_curvas_20261203.svg": {
+    "sha256": "78429f91914bdd6b24c975577a09bbb9ad022f3d8b32c4574ec690202ec1e164",
+    "bytes": 43003
+  },
+  "outputs/comparacao_adc_20261123/dados.json": {
+    "sha256": "cb2be0010450a446d1b0a78533b72492f18f6ca673f834ffe6d3ace7cd14a2be",
+    "bytes": 4714
+  },
+  "outputs/digital_selecionado_20261130/descida_23_21.csv": {
+    "sha256": "83d3fad24d6ce6e3b30099e728cea5cb0a3e26e11f8eb8e17a651acf2dc749dd",
+    "bytes": 176603
+  },
+  "outputs/digital_selecionado_20261130/pwm_trechos_selecionados.png": {
+    "sha256": "63dfe3e17f4f91e05ff5d4009e1a9ebee7f5e1a5f25a1df158b82f3c0f2e4b49",
+    "bytes": 214884
+  },
+  "outputs/digital_selecionado_20261130/pwm_trechos_selecionados.svg": {
+    "sha256": "4a55a77252f0200eaa89b0cc46501cb7879d6b1e04d01fea80c44207cc6d32a4",
+    "bytes": 116163
+  },
+  "outputs/digital_selecionado_20261130/quatro_trechos_selecionados.png": {
+    "sha256": "1c538f09920070ee58f32e8cd9f85e1290cc57f770ece83a8274e4ab03f170a7",
+    "bytes": 408831
+  },
+  "outputs/digital_selecionado_20261130/quatro_trechos_selecionados.svg": {
+    "sha256": "9786bc9a289fbafb47a9bf2a44ce8057b6a27cc1d6ebe8e8895d484ac33e44e4",
+    "bytes": 243046
+  },
+  "outputs/digital_selecionado_20261130/selecao_e_resultados.json": {
+    "sha256": "7852ca3ac1a1750d909a641f2db239146b42606d57407dc62b49559b3db70a69",
+    "bytes": 8231
+  },
+  "outputs/digital_selecionado_20261130/subida_21_23.csv": {
+    "sha256": "cb68225662d19ce0a405c6194ba2f0516136bab0264a59ac9ff45d2ba9cb8148",
+    "bytes": 210388
+  },
+  "outputs/digital_selecionado_20261130/trechos_digitais_selecionados.zip": {
+    "sha256": "e089587a6171195a2e33813ef57b602cc0b9213246580279de1850da24086ab4",
+    "bytes": 88677
+  },
+  "outputs/digital_selecionado_20261130/ultima_abertura_torneira.csv": {
+    "sha256": "c261bb0d4cc7388846d3e95c925ca02258cc85890174a9a4f79baabee92ed8c9",
+    "bytes": 259508
+  },
+  "outputs/digital_selecionado_20261130/ultimo_fechamento_torneira.csv": {
+    "sha256": "2880397041b291b9c94f86258f4b4602de48f8953bf8846a6d5bf6d577a77160",
+    "bytes": 318036
+  },
+  "outputs/fechamento_tcc_20261130/metricas_experimentais.json": {
+    "sha256": "2b7f4c71da46502b195fabae0ece32106ce91f3afe67140e97925fe3007bca44",
+    "bytes": 1177
+  },
+  "outputs/fechamento_tcc_20261130/figuras/comparacao_degraus_20261130.png": {
+    "sha256": "8bf9db984a7151264a19d5726ab661b33933671907147816c76ac46a93d222a2",
+    "bytes": 258710
+  },
+  "outputs/fechamento_tcc_20261130/figuras/comparacao_perturbacoes_20261130.png": {
+    "sha256": "ca590cd08267ff172c6ef7ebe7be3e2e20e019b598d54b77df9c04388c528b13",
+    "bytes": 313211
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/calculos.json": {
+    "sha256": "4efb1fd824ea32843bf065805105ad7e50f2f2cba8e5e505c7273cbb9154bd14",
+    "bytes": 8581
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/curvas_malha_aberta.csv": {
+    "sha256": "d5918bae0f44615fd828faf43e7710b984769aed224968301f30c88a214a14e4",
+    "bytes": 615860
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/caracterizacao_bomba_sg3525_faixa_ativa_20261204.png": {
+    "sha256": "32c6b29647288e6a55c70d8554a75e1a0f6c31d00e6f733463ff7830a621cd7a",
+    "bytes": 155409
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/caracterizacao_bomba_sg3525_faixa_ativa_20261204.svg": {
+    "sha256": "135d248b3b660f0d82ebeec9795d9d83aa71f87bd03952828640fa93b5825bf0",
+    "bytes": 50836
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/malha_aberta_sg3525_faixa_ativa_20261204.png": {
+    "sha256": "8ef295682e28110a263e870a0acf1610656f00ff42e79df9f2f5a2fcd89abc18",
+    "bytes": 214009
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/malha_aberta_sg3525_faixa_ativa_20261204.svg": {
+    "sha256": "c76037afd63a2d186b2dafbef26937e0d3d2b43ce3efefbebcb7d46c4ebd5ea2",
+    "bytes": 244188
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/previsao_pi_sg3525_faixa_ativa_20261204.png": {
+    "sha256": "d226fbbaea2ca8b5dc8e64d3c571582f73ccb92edc54b1b0cf12cd8d0e09a6a7",
+    "bytes": 136619
+  },
+  "outputs/modelo_sg3525_faixa_ativa_20261204/figuras/previsao_pi_sg3525_faixa_ativa_20261204.svg": {
+    "sha256": "663ff9f3a815e42ab20f1666238ecc70b792434bd186d066d3afeff0f735e622",
+    "bytes": 37899
+  },
+  "outputs/ponto_operacao_20261125_233125/calculos.json": {
+    "sha256": "8db5e69004573ea1f26d2da356853c64b027af312e191cee77eb5e7742b559f9",
+    "bytes": 4515
+  },
+  "outputs/projeto_pi_por_polos_20261205/calculos.json": {
+    "sha256": "21ecc49f753201b1bb5390ddee401fcc7838e31da66c825a2394dfb4ab9c0c38",
+    "bytes": 1862
+  },
+  "outputs/vazao_volume_tempo_20261203/calculos.json": {
+    "sha256": "faa23cd2adbcf257f86940d7bdab5fefe053a78c545770e01d121efa304da3dc",
+    "bytes": 17152
+  },
+  "outputs/vazao_volume_tempo_20261203/resultados_por_repeticao.csv": {
+    "sha256": "17a1dcc37aff7c2bccb35043a452a0022cd03e4d97ac649b17fc4f6f36de3721",
+    "bytes": 5262
+  },
+  "outputs/vazao_volume_tempo_20261203/resumo_por_pwm.csv": {
+    "sha256": "177bd54351d64fcb78251530ffc911b7862480a6761d1fdba8241954bba0f253",
+    "bytes": 483
+  }
+}

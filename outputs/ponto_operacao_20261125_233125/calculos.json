@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "csv": "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\ensaios\\ensaio_20261125_233125_638024.csv",
+    "csv_sha256": "ea914c056c6a0963fdcff25cdb760b5051cd9aac5074606a7a9d8bda6cb7a1c1",
+    "pump_curve": "C:\\Users\\helde\\OneDrive\\Nilo - Correção do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\analise_vazao\\resumo_por_pwm.csv",
+    "pump_curve_sha256": "1b8a6d4a04b9bbbc2ad7269bd57f1bf67fbaa4a5fee5cd5ed012cc6ca37148cc",
+    "sg3525": "Pares V_CTRL/PWM da tabela caracterizacao_sg3525 da metodologia vigente; regressao local em 1.6,1.8,2.0,2.2 V."
+  },
+  "plateau": {
+    "session": "1",
+    "start_s": 1203.493,
+    "end_s": 1263.493,
+    "samples": 601,
+    "h0_cm": 23.158194675540763,
+    "pwm_pct": 37.34,
+    "std_cm": 0.032414850003791025,
+    "trend_cm_min": 0.094275631422712,
+    "final_indicator": "EST",
+    "provisional": true,
+    "note": "Patamar local com pequena subida residual; nao e comprovacao de equilibrio fisico definitivo. Ref_cm=14 em MA nao e referencia aplicada."
+  },
+  "parameters": {
+    "A_m2": 0.006939778171779853,
+    "hd_m": 0.26,
+    "Q0_ml_s": 27.52032675579396,
+    "Qout_corrected_for_drift_ml_s": 27.41128476094761,
+    "pump_interpolation_interval_pct": [
+      30.11,
+      40.27
+    ],
+    "kq_ml_s_per_pp": 1.0410831382761705,
+    "Ceq_m_2_5_s": 3.9251442654913e-05,
+    "tau_s": 247.92363070442065,
+    "Km_m_per_pp": 0.03719270344348529,
+    "Rlocal_s_m2": 35725.00799990778,
+    "Sd_V_m": 2.8924644442153706,
+    "Sa_V_m": 4.194073444112287,
+    "Md_pp_V": 30.303030303030305,
+    "Ma_pp_V": 45.45000000000007,
+    "Ma_offset": -51.33000000000016,
+    "estimated_analog_Vctrl": 1.9509350935093515,
+    "gamma": 2.1747825000000027,
+    "Gcommand_to_height_digital_gain": 1.1270516194995543,
+    "Gcommand_to_height_analog_gain": 1.6904083715064089,
+    "Ke_digital": 3.259956736197812,
+    "Ke_analog": 7.089696860640126,
+    "equivalent_static_level_change_per_pwm_count_cm": 0.3635650385482433
+  },
+  "controllers": {
+    "analog": {
+      "R13_ohm": 10080.0,
+      "R14_ohm": 48300.0,
+      "C8_F": 0.0011,
+      "Kp": 4.791666666666667,
+      "Ki": 0.09018759018759018,
+      "Ti_s": 53.13,
+      "note": "Componentes atuais mantidos; recalculo nao exige substituir o PI analogico."
+    },
+    "digital_exact_equivalent": {
+      "Kp": 10.420832812500013,
+      "Ki": 0.19613839285714307
+    },
+    "digital_menu": {
+      "Kp": 10.4,
+      "Ki": 0.195,
+      "Ta_s": 1.0,
+      "B0": 10.4975,
+      "B1": -10.3025,
+      "kp_rounding_pct": -0.19991504397828264,
+      "ki_rounding_pct": -0.5804028678730977,
+      "nominal_poles": [
+        0.9787736792870362,
+        0.8794469413407938
+      ]
+    }
+  },
+  "simulations": {
+    "analog_linear_ideal": {
+      "rise_10_90_s": 12.780000000000001,
+      "overshoot_pct": 6.650233926115701,
+      "settling_2pct_s": 101.60000000000001
+    },
+    "digital_Tustin_1s_ideal": {
+      "rise_10_90_s": 11.9,
+      "overshoot_pct": 6.864428845972781,
+      "settling_2pct_s": 100.61
+    },
+    "digital_with_nominal_1s_moving_average": {
+      "rise_10_90_s": 10.92,
+      "overshoot_pct": 7.147816279723673,
+      "settling_2pct_s": 99.39
+    },
+    "digital_nonlinear_pump_filter_pwm_quantization": {
+      "rise_10_90_s": 11.549999999999999,
+      "overshoot_pct": 7.437312635946247,
+      "settling_2pct_s": 105.49000000000001
+    },
+    "digital_predicted_pwm_range_1cm_step": [
+      37.555135614771686,
+      46.5411046979245
+    ],
+    "digital_filtered_predicted_pwm_range_1cm_step": [
+      37.55170089406713,
+      46.5411046979245
+    ],
+    "assumptions": "Degrau pequeno de 1 cm a partir do equilibrio. Casos lineares: retencao exata, dt=.01 s; sem quantizacao ou saturacao. Caso filtrado inclui media de 100 amostras. Verificacao nao linear: Euler dt=.01 s, curva Qin por trechos, PWM inteiro 0..1023 e media de 100 amostras. Nenhum caso inclui ruido, incertezas ou atrasos adicionais; previsoes, nao ensaios."
+  },
+  "protocol": "Um unico par de ganhos por implementacao, tres repeticoes do mesmo degrau de 23 para 24 cm, Ta=1 s, filtro e valvula fixos; estabilizar antes de cada repeticao, manter registro tambem do retorno; observar ao menos 300 s apos cada degrau e prolongar se houver deriva. Registrar ajustes reais do analogico e valores salvos no ESP32. Ainda pendente de ensaio fisico."
+}

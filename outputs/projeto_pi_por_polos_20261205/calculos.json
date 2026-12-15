@@ -1,0 +1,59 @@
+{
+  "status": "Projeto nominal apresentado no manuscrito; distinto dos ajustes experimentais.",
+  "source": "C:\\Users\\helde\\OneDrive\\Nilo - Corre\u00e7\u00e3o do tcc\\CODIGOS DE VSCODE\\Tanque_de_nivel_heldenilo-rev1.0\\outputs\\material_complementar_20261206\\outputs\\modelo_sg3525_faixa_ativa_20261204\\calculos.json",
+  "source_sha256": "4efb1fd824ea32843bf065805105ad7e50f2f2cba8e5e505c7273cbb9154bd14",
+  "plant": {
+    "K_analog": 7.184826020876274,
+    "tau_s": 256.7389065213088
+  },
+  "targets": {
+    "overshoot_max_pct": 10,
+    "settling_max_s": 200
+  },
+  "desired_poles_per_s": [
+    -0.025,
+    -0.1
+  ],
+  "Kp": 4.327503995896552,
+  "Ki_per_s": 0.08933372421800011,
+  "Ti_s": 48.44199694771699,
+  "C_F": 0.0011,
+  "R13_ohm": 10176.346246043257,
+  "R14_ohm": 44038.17904337907,
+  "continuous": {
+    "overshoot_pct": 8.021303434893735,
+    "settling_2pct_s": 105.7,
+    "rise_10_90_s": 13.830000000000002
+  },
+  "rounded_components": {
+    "R13_ohm": 10200,
+    "R14_ohm": 44000,
+    "Kp": 4.313725490196078,
+    "Ki": 0.08912655971479501,
+    "metrics": {
+      "overshoot_pct": 8.045288954137831,
+      "settling_2pct_s": 105.84,
+      "rise_10_90_s": 13.860000000000001
+    }
+  },
+  "digital": {
+    "gamma": 2.138881751824818,
+    "Kp": 9.256019327772117,
+    "Ki": 0.19107427255243123,
+    "Ta_s": 1,
+    "metrics": {
+      "overshoot_pct": 8.302361174681728,
+      "settling_2pct_s": 104.41,
+      "rise_10_90_s": 12.96
+    }
+  },
+  "checks": {
+    "analytic_vs_RK4_max_error": 5.10702591327572e-15
+  },
+  "assumptions": [
+    "Modelo linear incremental perto do ponto de operacao.",
+    "Ganhos nominais do sensor, acionamento e componentes.",
+    "Sem filtro, saturacao, quantizacao ou tolerancias.",
+    "Metas verificadas na resposta completa, incluindo o zero do PI."
+  ]
+}

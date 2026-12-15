@@ -1,0 +1,38 @@
+MATERIAL COMPLEMENTAR — BANCADA DE NÍVEL
+Heldenilo Aguiar Martins — 06/12/2026
+
+Este pacote reúne uma cópia do firmware apresentado no apêndice, incluindo o
+arquivo EstabilidadeNivel.h, os programas de aquisição e os registros originais
+utilizados na caracterização e na comparação. Não publica dados na internet.
+
+Para repetir as análises em uma cópia descompactada:
+  python -m pip install -r requirements-analise.txt
+  python reproduzir.py
+
+As saídas ficam em outputs/, incluindo gráficos PNG/SVG, tabelas CSV e relatórios
+JSON. Não é necessário MATLAB para executar estes programas. Nenhum programa
+de revisão do manuscrito está incluído, e os dados de entrada não são reescritos.
+
+Para a aquisição, consulte aquisicao/requirements.txt e os programas dessa pasta.
+O projeto PlatformIO está em firmware/. As versões encontradas na estação de
+desenvolvimento foram registradas em VERSOES_OBSERVADAS.json; esse registro não
+substitui a configuração efetivamente gravada no ESP32 durante os ensaios.
+
+Os ajustes dos ensaios digitais são Kp=10,40; Ki=0,195; período=1 s. Valores da
+memória não volátil podem substituir os padrões declarados no código. O pacote
+nunca grava esses ajustes no microcontrolador automaticamente.
+
+Nomes históricos de janelas nos relatórios e códigos foram preservados para
+rastreabilidade. Nos textos revisados, usa-se válvula de base e válvula auxiliar.
+Os diagramas antigos do Simulink não são parâmetros de entrada destes cálculos.
+
+As cópias de alguns programas receberam adaptações apenas de caminhos e nomes
+de apresentação para funcionar fora da estação original; o modelo físico e os
+dados originais foram preservados. Os hashes de todos os arquivos fornecidos
+constam em MANIFESTO_SHA256.json. Arquivos JSON históricos podem conservar o
+caminho de origem como metadado; o fluxo reproduzir.py usa os CSV deste pacote.
+
+Não há no pacote licença de redistribuição de bibliotecas de terceiros:
+LiquidCrystal, MultiMap e a plataforma ESP32 são dependências externas, cujas
+licenças devem ser consultadas nos respectivos projetos. Nenhum segredo ou
+credencial de conexão é necessário para a aquisição serial.

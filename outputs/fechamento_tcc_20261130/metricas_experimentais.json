@@ -1,0 +1,42 @@
+[
+  {
+    "implementation": "analogico",
+    "direction": "subida",
+    "base_cm": 21.226536666666664,
+    "final_cm": 23.218258333333335,
+    "observed_change_cm": 1.9917216666666704,
+    "crossing10_s": 288.4,
+    "crossing90_s": 303.4,
+    "rise_or_fall_10_90_s": 15.0
+  },
+  {
+    "implementation": "digital",
+    "direction": "subida",
+    "base_cm": 21.004510000000003,
+    "final_cm": 23.024575707154742,
+    "observed_change_cm": 2.020065707154739,
+    "crossing10_s": 844.293,
+    "crossing90_s": 856.893,
+    "rise_or_fall_10_90_s": 12.600000000000023
+  },
+  {
+    "implementation": "analogico",
+    "direction": "descida",
+    "base_cm": 23.218258333333335,
+    "final_cm": 21.09114166666667,
+    "observed_change_cm": -2.127116666666666,
+    "crossing10_s": 456.9,
+    "crossing90_s": 471.9,
+    "rise_or_fall_10_90_s": 15.0
+  },
+  {
+    "implementation": "digital",
+    "direction": "descida",
+    "base_cm": 23.024553333333333,
+    "final_cm": 20.971328333333336,
+    "observed_change_cm": -2.0532249999999976,
+    "crossing10_s": 994.793,
+    "crossing90_s": 1005.693,
+    "rise_or_fall_10_90_s": 10.899999999999977
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "case": "projeto_nominal",
+    "omega_b_rad_s": 0.13797159438655968,
+    "omega_s_rad_s": 6.283185307179586,
+    "ratio": 45.53970210401261,
+    "Ta_max_for_minimum_10_s": 4.5539702104012605
+  },
+  {
+    "case": "ajustes_digitais_aplicados",
+    "omega_b_rad_s": 0.1510909828579264,
+    "omega_s_rad_s": 6.283185307179586,
+    "ratio": 41.585442018652955,
+    "Ta_max_for_minimum_10_s": 4.158544201865295
+  }
+]
